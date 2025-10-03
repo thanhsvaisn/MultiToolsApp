@@ -1,0 +1,71 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+
+[project]
+name = "multitoolsapp"
+version = "1.0.0"
+description = "Ứng dụng đa công cụ cho desktop (ThanhDZ)."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { file = "LICENSE" }
+authors = [{ name = "Luu Quang Thanh", email = "thanhluuhn28@gmail.com" }]
+keywords = ["video", "audio", "editing", "tools", "desktop", "capcut", "pyqt"]
+
+# Phụ thuộc runtime
+dependencies = [
+  "PyQt6>=6.6",
+  "python-dotenv>=0.19.0"
+]
+
+# Phân loại (hiển thị trên PyPI)
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: End Users/Desktop",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Operating System :: OS Independent",
+  "Topic :: Multimedia :: Video",
+  "Topic :: Multimedia :: Sound/Audio",
+]
+
+[project.urls]
+Homepage = "https://gitlab.com/yourusername/multitoolsapp"
+Source   = "https://gitlab.com/yourusername/multitoolsapp"
+Tracker  = "https://gitlab.com/yourusername/multitoolsapp/-/issues"
+CI       = "https://gitlab.com/yourusername/multitoolsapp/-/pipelines"
+
+# Lệnh chạy:
+# - scripts: CLI (hiện terminal, đa nền tảng)
+# - gui-scripts: GUI (Windows sẽ ẩn console)
+[project.scripts]
+multitools-app = "src.main:main"
+
+[project.gui-scripts]
+multitoolsapp-gui = "src.main:main"
+
+# Nhóm phụ thuộc tuỳ chọn (dev)
+[project.optional-dependencies]
+dev = [
+  "ruff>=0.5.0",
+  "pytest>=7.0.0",
+  "pytest-cov>=3.0.0",
+  "build>=0.7.0",
+  "twine>=3.8.0",
+  "pyinstaller>=5.0.0"
+]
+
+# ----- Cấu hình setuptools (src layout + asset) -----
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-dir]
+"" = "src"
+
+[tool.setuptools.package-data]
+"multitoolsapp" = ["assets/**/*", "templates/**/*"]

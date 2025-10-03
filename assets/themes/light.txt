@@ -1,0 +1,32 @@
+/* Base */
+* { font-family: "Segoe UI", "Inter", sans-serif; }
+QWidget#NavContainer { background: rgba(255,255,255,0.92); }
+QLabel#AppTitle { color: #1F2937; font-size: 18px; font-weight: 600; }
+QLabel#LogoLabel { padding: 0; }
+
+/* Tool buttons */
+QPushButton[toolButton="true"] {
+  color: #111827; background: rgba(17,24,39,0.04);
+  border: 1px solid rgba(17,24,39,0.06); border-radius: 12px;
+  padding: 8px 12px; min-width: 100px; min-height: 40px;
+}
+QPushButton[toolButton="true"]:hover { background: rgba(17,24,39,0.08); }
+QPushButton[toolButton="true"]:checked {
+  background: qlineargradient(x1:0, y1:0, x2:1, y2:0, stop:0 rgba(17,24,39,0.10), stop:1 rgba(17,24,39,0.06));
+  border-color: rgba(17,24,39,0.25);
+}
+QPushButton[toolButton="true"]:focus { outline: none; border-color: rgba(59,130,246,0.8); }
+
+/* Icon buttons */
+QPushButton[iconButton="true"] {
+  color: #111827; background: rgba(17,24,39,0.04);
+  border: 1px solid rgba(17,24,39,0.06); border-radius: 12px; padding: 6px;
+}
+QPushButton[iconButton="true"]:hover { background: rgba(17,24,39,0.08); border-color: rgba(17,24,39,0.18); }
+
+/* Notification badge */
+QLabel#NotificationBadge {
+  color: white; font-size: 10px; font-weight: 700;
+  background: qlineargradient(x1:0, y1:0, x2:1, y2:1, stop:0 #FF6B6B, stop:1 #F94D6A);
+  border-radius: 9px; border: 1px solid rgba(255,255,255,0.7);
+}

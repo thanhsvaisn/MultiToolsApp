@@ -1,0 +1,12 @@
+<RCC>
+  <qresource prefix="/icons">
+    <file>assets/icons/dark-mode.svg</file>
+    <file>assets/icons/light-mode.svg</file>
+    <file>assets/icons/notification.svg</file>
+    <file>assets/icons/settings.svg</file>
+
+    <!-- đặt logo và avata từ folder assets/logo nhưng alias để dùng đường dẫn ngắn -->
+    <file alias="logo.png">assets/logo/logo.png</file>
+    <file alias="avata.jpg">assets/logo/avata.jpg</file>
+  </qresource>
+</RCC>
